@@ -1,0 +1,27 @@
+<roblox version="4">
+  <Item class="Model">
+    <Properties>
+      <string name="Name">ArcadeTestModel</string>
+    </Properties>
+    <Item class="Part">
+      <Properties>
+        <string name="Name">NeonPad</string>
+        <bool name="Anchored">true</bool>
+        <Vector3 name="size">
+          <X>16</X>
+          <Y>1</Y>
+          <Z>16</Z>
+        </Vector3>
+        <Color3 name="Color">4278246399</Color3>
+      </Properties>
+    </Item>
+    <Item class="Script">
+      <Properties>
+        <string name="Name">TestScript</string>
+        <ProtectedString name="Source"><![CDATA[
+print("ArcadeTestModel cargado!")
+        ]]></ProtectedString>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>
